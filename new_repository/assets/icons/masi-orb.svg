@@ -1,0 +1,46 @@
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="outerGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.35"/>
+      <stop offset="70%" stop-color="#0EA5E9" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbCore" cx="42%" cy="38%" r="58%">
+      <stop offset="0%" stop-color="#1E4E56"/>
+      <stop offset="45%" stop-color="#0E272E"/>
+      <stop offset="85%" stop-color="#071318"/>
+      <stop offset="100%" stop-color="#165C66"/>
+    </radialGradient>
+    <linearGradient id="arcBright" x1="22" y1="24" x2="104" y2="104" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A5F3FC"/>
+      <stop offset="40%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="arcSecondary" x1="102" y1="30" x2="28" y2="98" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E0F2FE" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#2DD4BF" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="specular" cx="35%" cy="30%" r="35%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#67E8F9" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Soft outer aura -->
+  <circle cx="64" cy="64" r="62" fill="url(#outerGlow)"/>
+
+  <!-- Main orb body -->
+  <circle cx="64" cy="64" r="50" fill="url(#orbCore)" stroke="#5EEAD4" stroke-opacity="0.45" stroke-width="2"/>
+
+  <!-- Luminous energy arcs -->
+  <path d="M28 72C28 47.6995 47.6995 28 72 28C83.8 28 94.5 32.6 102.4 40.2" stroke="url(#arcBright)" stroke-width="5.5" stroke-linecap="round"/>
+  <path d="M100 56C100 80.3005 80.3005 100 56 100C44.2 100 33.5 95.4 25.6 87.8" stroke="url(#arcSecondary)" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M40 46C46.5 38.5 56.2 34 67 34" stroke="#E0F2FE" stroke-opacity="0.7" stroke-width="2.2" stroke-linecap="round"/>
+
+  <!-- Specular highlight & starlight -->
+  <circle cx="48" cy="44" r="18" fill="url(#specular)"/>
+  <circle cx="46" cy="40" r="3.8" fill="#F0FDFA" fill-opacity="0.95"/>
+  <circle cx="84" cy="82" r="2.6" fill="#5EEAD4" fill-opacity="0.85"/>
+  <circle cx="78" cy="42" r="1.8" fill="#BAE6FD" fill-opacity="0.8"/>
+</svg>

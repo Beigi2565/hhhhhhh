@@ -1,0 +1,28 @@
+<RCC>
+    <qresource prefix="/">
+        <file>qml/Main.qml</file>
+        <file>qml/theme/Theme.qml</file>
+        <file>qml/components/AppIcon.qml</file>
+        <file>qml/components/GlassButton.qml</file>
+        <file>qml/components/GlassSwitch.qml</file>
+        <file>qml/components/SettingsRow.qml</file>
+        <file>qml/components/WindowResizeHandles.qml</file>
+        <file>qml/components/TypingIndicator.qml</file>
+        <file>qml/components/MessageBubble.qml</file>
+        <file>qml/components/ChatInputBox.qml</file>
+        <file>qml/layout/HeaderBar.qml</file>
+        <file>qml/layout/Sidebar.qml</file>
+        <file>qml/layout/ChatView.qml</file>
+        <file>qml/pages/SettingsPage.qml</file>
+        <file>assets/icons/masi-orb.svg</file>
+        <file>assets/icons/send.svg</file>
+        <file>assets/icons/plus.svg</file>
+        <file>assets/icons/menu.svg</file>
+        <file>assets/icons/more-vertical.svg</file>
+        <file>assets/icons/new-chat.svg</file>
+        <file>assets/icons/chat.svg</file>
+        <file>assets/icons/sidebar-toggle.svg</file>
+        <file>assets/icons/chevron-left.svg</file>
+        <file>assets/icons/settings.svg</file>
+    </qresource>
+</RCC>
